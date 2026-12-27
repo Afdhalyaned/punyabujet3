@@ -1,0 +1,437 @@
+[
+  {
+    "code": "5100",
+    "key": "groceries",
+    "name": "Belanja dapur",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "groceries",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "shopping-basket"
+  },
+  {
+    "code": "5110",
+    "key": "dining",
+    "name": "Makan dan jajan",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "want",
+    "report_group": "dining",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "utensils"
+  },
+  {
+    "code": "5120",
+    "key": "online_shopping",
+    "name": "Belanja online",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "want",
+    "report_group": "online_shopping",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "shopping-bag"
+  },
+  {
+    "code": "5130",
+    "key": "personal_care",
+    "name": "Baju dan perawatan",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "want",
+    "report_group": "personal_care",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "shirt"
+  },
+  {
+    "code": "5140",
+    "key": "entertainment",
+    "name": "Hiburan",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "want",
+    "report_group": "leisure",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "party-popper"
+  },
+  {
+    "code": "5150",
+    "key": "travel",
+    "name": "Liburan dan mudik",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "want",
+    "report_group": "leisure",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "plane"
+  },
+  {
+    "code": "5160",
+    "key": "subscriptions",
+    "name": "Langganan digital",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "want",
+    "report_group": "subscriptions",
+    "is_reducible": true,
+    "cash_flow_activity": "operating",
+    "icon": "repeat"
+  },
+  {
+    "code": "5200",
+    "key": "education",
+    "name": "Sekolah",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "education",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "graduation-cap"
+  },
+  {
+    "code": "5210",
+    "key": "transport",
+    "name": "Transport dan kendaraan",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "transport",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "car"
+  },
+  {
+    "code": "5220",
+    "key": "utilities",
+    "name": "Listrik, pulsa, wifi",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "utilities",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "zap"
+  },
+  {
+    "code": "5230",
+    "key": "health",
+    "name": "Kesehatan",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "health",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "heart-pulse"
+  },
+  {
+    "code": "5240",
+    "key": "housing",
+    "name": "Sewa atau cicilan rumah",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "housing",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "house"
+  },
+  {
+    "code": "5250",
+    "key": "home_services",
+    "name": "Iuran dan jasa rumah",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "home_services",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "wrench"
+  },
+  {
+    "code": "5260",
+    "key": "home_equipment",
+    "name": "Perabot dan elektronik",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "home_equipment",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "monitor"
+  },
+  {
+    "code": "5270",
+    "key": "insurance",
+    "name": "Asuransi",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "insurance",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "shield"
+  },
+  {
+    "code": "5280",
+    "key": "work",
+    "name": "Kebutuhan kerja",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "work",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "briefcase"
+  },
+  {
+    "code": "5290",
+    "key": "tax",
+    "name": "Pajak",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "need",
+    "report_group": "tax",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "receipt"
+  },
+  {
+    "code": "5300",
+    "key": "family_support",
+    "name": "Buat orang tua dan keluarga",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "social",
+    "report_group": "family_support",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "gift"
+  },
+  {
+    "code": "5310",
+    "key": "donation",
+    "name": "Donasi dan hadiah",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "social",
+    "report_group": "donation",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "hand-coins"
+  },
+  {
+    "code": "5400",
+    "key": "bank_fees",
+    "name": "Biaya bank dan admin",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "need",
+    "report_group": "bank_fees",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "landmark"
+  },
+  {
+    "code": "5410",
+    "key": "cash_withdrawal",
+    "name": "Tarik tunai",
+    "type": "expense",
+    "frequency": "occasional",
+    "spending_group": "unclear",
+    "report_group": "cash_withdrawal",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "banknote"
+  },
+  {
+    "code": "5900",
+    "key": "other_expense",
+    "name": "Lainnya",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "unclear",
+    "report_group": "other",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "ellipsis"
+  },
+  {
+    "code": "5910",
+    "key": "unspecified",
+    "name": "Belum terinci",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "unclear",
+    "report_group": "unspecified",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "circle-help"
+  },
+  {
+    "code": "5920",
+    "key": "estimated_spending",
+    "name": "Pengeluaran perkiraan",
+    "type": "expense",
+    "frequency": "monthly",
+    "spending_group": "unclear",
+    "report_group": "estimated",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "calculator"
+  },
+  {
+    "code": "4100",
+    "key": "salary",
+    "name": "Gaji",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "briefcase"
+  },
+  {
+    "code": "4110",
+    "key": "bonus",
+    "name": "THR dan bonus",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "sparkles"
+  },
+  {
+    "code": "4120",
+    "key": "business_income",
+    "name": "Usaha dan sampingan",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "store"
+  },
+  {
+    "code": "4130",
+    "key": "family_income",
+    "name": "Kiriman keluarga",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "users"
+  },
+  {
+    "code": "4140",
+    "key": "reimbursement",
+    "name": "Reimburse dan refund",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "undo"
+  },
+  {
+    "code": "4150",
+    "key": "interest",
+    "name": "Bunga, cashback, dividen",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "percent"
+  },
+  {
+    "code": "4900",
+    "key": "other_income",
+    "name": "Pemasukan lain",
+    "type": "income",
+    "is_reducible": false,
+    "cash_flow_activity": "operating",
+    "icon": "plus"
+  },
+  {
+    "code": "1100",
+    "key": "bank_and_wallet",
+    "name": "Bank dan dompet digital",
+    "type": "asset",
+    "is_reducible": false
+  },
+  {
+    "code": "1200",
+    "key": "investment",
+    "name": "Investasi",
+    "type": "asset",
+    "is_reducible": false,
+    "cash_flow_activity": "investing"
+  },
+  {
+    "code": "1300",
+    "key": "valuables",
+    "name": "Barang berharga",
+    "type": "asset",
+    "is_reducible": false,
+    "cash_flow_activity": "investing"
+  },
+  {
+    "code": "1400",
+    "key": "prepaid",
+    "name": "Sudah dibayar, belum dipakai",
+    "type": "asset",
+    "is_reducible": false,
+    "cash_flow_activity": "operating"
+  },
+  {
+    "code": "1900",
+    "key": "untracked_transfer",
+    "name": "Transfer belum terlacak",
+    "type": "asset",
+    "is_reducible": false,
+    "cash_flow_activity": "operating"
+  },
+  {
+    "code": "2100",
+    "key": "credit_card",
+    "name": "Kartu kredit",
+    "type": "liability",
+    "is_reducible": false,
+    "cash_flow_activity": "operating"
+  },
+  {
+    "code": "2200",
+    "key": "loan",
+    "name": "Pinjaman",
+    "type": "liability",
+    "is_reducible": false,
+    "cash_flow_activity": "financing"
+  },
+  {
+    "code": "2300",
+    "key": "accrued",
+    "name": "Sudah dipakai, belum dibayar",
+    "type": "liability",
+    "is_reducible": false,
+    "cash_flow_activity": "operating"
+  },
+  {
+    "code": "3100",
+    "key": "opening_balance",
+    "name": "Saldo awal",
+    "type": "net_worth",
+    "is_reducible": false
+  },
+  {
+    "code": "3200",
+    "key": "investment_gain",
+    "name": "Kenaikan nilai aset",
+    "type": "net_worth",
+    "is_reducible": false
+  },
+  {
+    "code": "3900",
+    "key": "unexplained_difference",
+    "name": "Selisih belum dijelaskan",
+    "type": "net_worth",
+    "is_reducible": false
+  }
+]

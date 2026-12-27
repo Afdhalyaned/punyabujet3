@@ -1,0 +1,13 @@
+{
+  "review_min_amount": 5000000,
+  "event_note_min_amount": 500000000,
+  "max_need_ratio": 85,
+  "min_saving_ratio": 20,
+  "max_untracked_ratio": 5,
+  "emergency_fund_months": 3,
+  "max_upload_size_mb": 30,
+  "backup_keep_count": 30,
+  "max_dashboard_members": 4,
+  "statement_folder": "",
+  "wallet_names": "GoPay, OVO, DANA, LinkAja, ShopeePay, i.saku, AstraPay"
+}

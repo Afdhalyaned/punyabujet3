@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Punya Bujet 3",
+  "version": "0.9.0",
+  "identifier": "id.punyabujet.app",
+  "build": { "frontendDist": "../web" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "title": "Punya Bujet 3", "width": 1280, "height": 860, "minWidth": 720, "minHeight": 560 }],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "publisher": "Punya Bujet",
+    "license": "MIT",
+    "licenseFile": "../../LICENSE",
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "resources": { "../../vendor/pdfium/": "pdfium/", "../../THIRD_PARTY_LICENSES.md": "THIRD_PARTY_LICENSES.md", "../../LICENSE": "LICENSE" },
+    "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "installMode": "currentUser", "languages": ["Indonesian", "English"], "displayLanguageSelector": false, "customLanguageFiles": { "Indonesian": "installer/Indonesian.nsh" } } }
+  }
+}

@@ -1,0 +1,24 @@
+[package]
+name = "desktop"
+description = "The desktop window of Punya Bujet 3."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "punya-bujet-3"
+path = "src/main.rs"
+
+[dependencies]
+bridge = { path = "../bridge" }
+serde_json = "1.0.157"
+tauri = { version = "2.13", features = [] }
+tauri-plugin-dialog = "2.9"
+tauri-plugin-single-instance = "2"
+
+[build-dependencies]
+tauri-build = "2"
+
+[lints]
+workspace = true

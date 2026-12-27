@@ -1,0 +1,28 @@
+# Builds the installer when a tag such as v1.0.0 is pushed, and puts it into a draft release.
+name: Release
+on:
+  push: { tags: ["v*"] }
+permissions: { contents: write }
+jobs:
+  installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: python tools/check_privacy.py --history
+      - run: rustup toolchain install stable --profile minimal
+      - run: python tools/fetch_pdfium.py
+      - run: python tools/list_licenses.py
+      - run: cargo test --workspace --locked
+      - run: cargo install tauri-cli --version "^2" --locked
+      - run: cargo tauri build
+        working-directory: interface/desktop
+      - name: Write the checksum
+        shell: pwsh
+        run: |
+          Set-Location target/release/bundle/nsis
+          Get-ChildItem *-setup.exe | ForEach-Object { "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)" } | Set-Content SHA256SUMS.txt
+      - name: Create the draft release
+        shell: pwsh
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release create $env:GITHUB_REF_NAME --draft --generate-notes (Get-ChildItem target/release/bundle/nsis/*-setup.exe).FullName target/release/bundle/nsis/SHA256SUMS.txt

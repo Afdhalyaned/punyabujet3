@@ -1,0 +1,56 @@
+[
+  {
+    "reader": "mandiri",
+    "name": "Mandiri",
+    "statement_type": "savings",
+    "file_name_keywords": [
+      "e-Statement_"
+    ]
+  },
+  {
+    "reader": "mandiri_credit_card",
+    "name": "Mandiri",
+    "statement_type": "credit_card",
+    "file_name_keywords": [
+      "CC_eBilling"
+    ]
+  },
+  {
+    "reader": "jago_pocket",
+    "name": "Jago",
+    "statement_type": "pocket",
+    "file_name_keywords": [
+      "Jago_"
+    ]
+  },
+  {
+    "reader": "jago_monthly",
+    "name": "Jago",
+    "statement_type": "monthly",
+    "file_name_keywords": [
+      "Jago_monthly_statement"
+    ]
+  },
+  {
+    "reader": "gopay",
+    "name": "GoPay",
+    "statement_type": "monthly",
+    "file_name_keywords": [
+      "GoPay Transaction History"
+    ]
+  },
+  {
+    "reader": "bibit",
+    "name": "Bibit",
+    "statement_type": "transaction_history",
+    "file_name_keywords": [
+      "Transaction_history_"
+    ]
+  },
+  {
+    "reader": "excel_template",
+    "name": "Template Excel",
+    "statement_type": "template",
+    "file_name_keywords": []
+  }
+]

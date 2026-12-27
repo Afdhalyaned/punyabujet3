@@ -1,0 +1,1 @@
+{"main":{"identifier":"main","description":"The window may call the app and open file dialogs, nothing else.","local":true,"windows":["main"],"permissions":["core:default","dialog:allow-open","dialog:allow-save"]}}

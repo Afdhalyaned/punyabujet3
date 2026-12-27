@@ -1,0 +1,13 @@
+[package]
+name = "logic"
+description = "Use cases of Punya Bujet 3. Depends on the model only."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+model = { path = "../model" }
+
+[lints]
+workspace = true

@@ -1,0 +1,15 @@
+name: Bank belum kebaca
+description: Minta bank baru atau bentuk mutasi yang berubah
+labels: [bank]
+body:
+  - type: markdown
+    attributes:
+      value: "Coba dulu bikin template mutasi di menu Rekening. **Jangan lampirkan mutasi asli.** Cukup tulis ulang bentuknya dengan angka karangan."
+  - type: input
+    id: bank
+    attributes: { label: Bank dan jenis mutasi, placeholder: "Bank ABC, tabungan, PDF" }
+    validations: { required: true }
+  - type: textarea
+    id: layout
+    attributes: { label: Bentuk mutasinya, description: Judul kolom dan dua atau tiga baris karangan. }
+    validations: { required: true }

@@ -1,0 +1,89 @@
+{
+  "jago_pocket_partial.pdf": {
+    "reader": "jago_pocket",
+    "status": "ready",
+    "lines": 6,
+    "total_in": 6500000,
+    "total_out": 1167500,
+    "opening_balance": 1000000,
+    "closing_balance": 6332500
+  },
+  "jago_pocket_full.pdf": {
+    "reader": "jago_pocket",
+    "status": "ready",
+    "lines": 8,
+    "total_in": 6500000,
+    "total_out": 2732000,
+    "opening_balance": 1000000,
+    "closing_balance": 4768000
+  },
+  "jago_pocket_wrong_total.pdf": {
+    "reader": "jago_pocket",
+    "status": "held",
+    "lines": 6,
+    "total_in": 6500000,
+    "total_out": 1167500,
+    "opening_balance": 1000000,
+    "closing_balance": 6332500
+  },
+  "jago_monthly_two_pockets.pdf": {
+    "reader": "jago_monthly",
+    "status": "ready",
+    "lines": 4,
+    "total_in": 8500000,
+    "total_out": 1912300,
+    "pockets": 2
+  },
+  "mandiri_savings.pdf": {
+    "reader": "mandiri",
+    "status": "ready",
+    "lines": 4,
+    "total_in": 12000000,
+    "total_out": 6362500,
+    "opening_balance": 500000,
+    "closing_balance": 6137500
+  },
+  "mandiri_savings_locked.pdf": {
+    "reader": "mandiri",
+    "status": "locked",
+    "lines": 4,
+    "total_in": 12000000,
+    "total_out": 6362500,
+    "opening_balance": 500000,
+    "closing_balance": 6137500,
+    "password": "contoh123"
+  },
+  "mandiri_credit_card.pdf": {
+    "reader": "mandiri_credit_card",
+    "status": "ready",
+    "lines": 3,
+    "total_in": 500000,
+    "total_out": 426000,
+    "previous_bill": 500000,
+    "current_bill": 426000
+  },
+  "gopay.pdf": {
+    "reader": "gopay",
+    "status": "ready",
+    "lines": 4,
+    "total_in": 200000,
+    "total_out": 104500,
+    "coins_used": 500
+  },
+  "bibit.pdf": {
+    "reader": "bibit",
+    "status": "ready",
+    "lines": 2,
+    "total_buy": 500000,
+    "total_sell": 152000
+  },
+  "excel_template.xlsx": {
+    "reader": "excel_template",
+    "status": "ready",
+    "lines": 2,
+    "total_in": 1000000,
+    "total_out": 350000,
+    "opening_balance": 0,
+    "closing_balance": 650000
+  }
+}

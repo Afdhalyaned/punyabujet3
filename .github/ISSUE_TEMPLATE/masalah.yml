@@ -1,0 +1,25 @@
+name: Lapor masalah
+description: Ada yang salah atau angkanya nggak cocok
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Jangan lampirkan mutasi, nama, nomor rekening, password, atau saldo asli.** Issue ini bisa dibaca semua orang."
+  - type: textarea
+    id: what
+    attributes: { label: Apa yang terjadi, description: Sebutkan juga yang kamu harapkan. }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Langkah mengulanginya }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Versi aplikasi dan Windows, placeholder: "0.9.0, Windows 11" }
+    validations: { required: true }
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Privasi
+      options:
+        - { label: Nggak ada data pribadi di laporan ini, required: true }

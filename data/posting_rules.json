@@ -1,0 +1,2737 @@
+[
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Pocket Money",
+    "priority": 10,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Movement between Pockets",
+    "priority": 20,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Tambah Uang Kantong",
+    "priority": 30,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Tarik Uang Kantong",
+    "priority": 40,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Pindah uang antar Kantong",
+    "priority": 50,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Deposit from",
+    "priority": 60,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "contains",
+    "bank": "gopay",
+    "keyword": "GoPay top up",
+    "priority": 70,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "keyword": "payment",
+    "direction": "in",
+    "priority": 80,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_and_wallet",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "keyword": "pembayaran",
+    "direction": "in",
+    "priority": 85,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "credit_card",
+    "match_type": "contains",
+    "bank": "mandiri",
+    "keyword": "pembayaran kartu kredit",
+    "priority": 90,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "investment",
+    "match_type": "prefix",
+    "bank": "jago",
+    "keyword": "Bibit",
+    "priority": 100,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "investment",
+    "match_type": "prefix",
+    "bank": "jago",
+    "line_type": "Stock Purchase",
+    "priority": 110,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "interest",
+    "line_type": "Bunga",
+    "match_type": "prefix",
+    "priority": 120,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "interest",
+    "line_type": "Pajak Bunga",
+    "match_type": "prefix",
+    "priority": 130,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "interest",
+    "line_type": "Cashback",
+    "match_type": "prefix",
+    "priority": 140,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "interest",
+    "keyword": "ACTIVATE",
+    "match_type": "prefix",
+    "line_type": "ACTIVATE",
+    "priority": 150,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "line_type": "Digital Product Payment Fee",
+    "match_type": "prefix",
+    "priority": 160,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "line_type": "Biaya Pembayaran Produk Digital",
+    "match_type": "prefix",
+    "priority": 170,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "line_type": "Insufficient Funds Fee",
+    "match_type": "prefix",
+    "priority": 180,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "line_type": "Outgoing Transfer Fee",
+    "match_type": "prefix",
+    "priority": 190,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "line_type": "Transaction Fee",
+    "match_type": "prefix",
+    "priority": 200,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "cash_withdrawal",
+    "line_type": "Cash Withdrawal",
+    "match_type": "prefix",
+    "priority": 210,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "cash_withdrawal",
+    "line_type": "Penarikan Tunai",
+    "match_type": "prefix",
+    "priority": 220,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "reimbursement",
+    "line_type": "Transaction Refund",
+    "match_type": "prefix",
+    "priority": 230,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "salary",
+    "keyword": "remun",
+    "match_type": "prefix",
+    "bank": "mandiri",
+    "direction": "in",
+    "priority": 240,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "salary",
+    "keyword": "gaji",
+    "match_type": "word",
+    "direction": "in",
+    "priority": 250,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "salary",
+    "keyword": "salary",
+    "match_type": "word",
+    "direction": "in",
+    "priority": 260,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "salary",
+    "keyword": "payroll",
+    "match_type": "word",
+    "direction": "in",
+    "priority": 270,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bonus",
+    "keyword": "THR",
+    "match_type": "word",
+    "direction": "in",
+    "priority": 280,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bonus",
+    "keyword": "bonus",
+    "match_type": "word",
+    "direction": "in",
+    "priority": 290,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "THR",
+    "match_type": "word",
+    "direction": "out",
+    "priority": 300,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "unspecified",
+    "keyword": "Generic Jago payment",
+    "match_type": "contains",
+    "bank": "jago",
+    "is_review_required": true,
+    "priority": 310,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "cash_withdrawal",
+    "keyword": "penarikan",
+    "match_type": "prefix",
+    "bank": "mandiri",
+    "priority": 320,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "top-up e-money",
+    "match_type": "prefix",
+    "bank": "mandiri",
+    "priority": 330,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "biaya",
+    "match_type": "prefix",
+    "bank": "mandiri",
+    "priority": 340,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "e-billing",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 350,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "membership fee",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 360,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "materai",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 370,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "stamp duty",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 380,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "interest",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 390,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "denda",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 400,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "bank_fees",
+    "keyword": "late charge",
+    "match_type": "prefix",
+    "bank": "mandiri_credit_card",
+    "priority": 410,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "other_expense",
+    "keyword": "refund",
+    "match_type": "prefix",
+    "bank": "gopay",
+    "direction": "in",
+    "priority": 420,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "interest",
+    "line_type": "Incoming Fund",
+    "match_type": "prefix",
+    "priority": 430,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "shopee indonesia",
+    "match_type": "prefix",
+    "priority": 440,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "tokopedia",
+    "match_type": "prefix",
+    "priority": 450,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "bayar ke tokopedia",
+    "match_type": "prefix",
+    "priority": 460,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "lazada",
+    "match_type": "prefix",
+    "priority": 470,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "blibli",
+    "match_type": "prefix",
+    "priority": 480,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "tiktok shop",
+    "match_type": "prefix",
+    "priority": 490,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "online_shopping",
+    "keyword": "bukalapak",
+    "match_type": "prefix",
+    "priority": 500,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "SPP",
+    "match_type": "prefix",
+    "priority": 510,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "ekskul",
+    "match_type": "prefix",
+    "priority": 520,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "sekolah",
+    "match_type": "prefix",
+    "priority": 530,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "seragam",
+    "match_type": "prefix",
+    "priority": 540,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "daycare",
+    "match_type": "prefix",
+    "priority": 550,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "bimbel",
+    "match_type": "prefix",
+    "priority": 560,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "uang pangkal",
+    "match_type": "prefix",
+    "priority": 570,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "kursus",
+    "match_type": "prefix",
+    "priority": 580,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "TK",
+    "match_type": "word",
+    "priority": 590,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "SD",
+    "match_type": "word",
+    "priority": 600,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "education",
+    "keyword": "SMP",
+    "match_type": "word",
+    "priority": 610,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "listrik",
+    "match_type": "prefix",
+    "priority": 620,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "PLN",
+    "match_type": "prefix",
+    "priority": 630,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "prepaid",
+    "match_type": "prefix",
+    "priority": 640,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "token listrik",
+    "match_type": "prefix",
+    "priority": 650,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "indosat",
+    "match_type": "prefix",
+    "priority": 660,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "wifi",
+    "match_type": "prefix",
+    "priority": 670,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "kuota",
+    "match_type": "prefix",
+    "priority": 680,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "telkom",
+    "match_type": "prefix",
+    "priority": 690,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "pulsa",
+    "match_type": "prefix",
+    "priority": 700,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "paket data",
+    "match_type": "prefix",
+    "priority": 710,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "xl axiata",
+    "match_type": "prefix",
+    "priority": 720,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "biznet",
+    "match_type": "prefix",
+    "priority": 730,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "indihome",
+    "match_type": "prefix",
+    "priority": 740,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "first media",
+    "match_type": "prefix",
+    "priority": 750,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "myrepublic",
+    "match_type": "prefix",
+    "priority": 760,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "by.u",
+    "match_type": "prefix",
+    "priority": 770,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "gotagihan",
+    "match_type": "prefix",
+    "priority": 780,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "PDAM",
+    "match_type": "prefix",
+    "priority": 790,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "smartfren",
+    "match_type": "prefix",
+    "priority": 800,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "telkomsel",
+    "match_type": "prefix",
+    "priority": 810,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "mytelkomsel",
+    "match_type": "prefix",
+    "priority": 820,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "IOH",
+    "match_type": "word",
+    "priority": 830,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "utilities",
+    "keyword": "IM3",
+    "match_type": "word",
+    "priority": 840,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "anthropic",
+    "match_type": "prefix",
+    "priority": 850,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "openai",
+    "match_type": "prefix",
+    "priority": 860,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "chatgpt",
+    "match_type": "prefix",
+    "priority": 870,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "claude",
+    "match_type": "prefix",
+    "priority": 880,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "google one",
+    "match_type": "prefix",
+    "priority": 890,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "google play",
+    "match_type": "prefix",
+    "priority": 900,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "google youtube",
+    "match_type": "prefix",
+    "priority": 910,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "youtube",
+    "match_type": "prefix",
+    "priority": 920,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "canva",
+    "match_type": "prefix",
+    "priority": 930,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "netflix",
+    "match_type": "prefix",
+    "priority": 940,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "spotify",
+    "match_type": "prefix",
+    "priority": 950,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "disney",
+    "match_type": "prefix",
+    "priority": 960,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "vidio",
+    "match_type": "prefix",
+    "priority": 970,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "icloud",
+    "match_type": "prefix",
+    "priority": 980,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "apple.com",
+    "match_type": "prefix",
+    "priority": 990,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "microsoft",
+    "match_type": "prefix",
+    "priority": 1000,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "steam",
+    "match_type": "prefix",
+    "priority": 1010,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "itemku",
+    "match_type": "prefix",
+    "priority": 1020,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "pmmax",
+    "match_type": "prefix",
+    "priority": 1030,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "subscriptions",
+    "keyword": "github",
+    "match_type": "prefix",
+    "priority": 1040,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "apotek",
+    "match_type": "prefix",
+    "priority": 1050,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "apotik",
+    "match_type": "prefix",
+    "priority": 1060,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "obat",
+    "match_type": "prefix",
+    "priority": 1070,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "klinik",
+    "match_type": "prefix",
+    "priority": 1080,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "rumah sakit",
+    "match_type": "prefix",
+    "priority": 1090,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "mitra keluarga",
+    "match_type": "prefix",
+    "priority": 1100,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "watsons",
+    "match_type": "prefix",
+    "priority": 1110,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "guardian",
+    "match_type": "prefix",
+    "priority": 1120,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "vitamin",
+    "match_type": "prefix",
+    "priority": 1130,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "puskesmas",
+    "match_type": "prefix",
+    "priority": 1140,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "salonpas",
+    "match_type": "prefix",
+    "priority": 1150,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "kimia farma",
+    "match_type": "prefix",
+    "priority": 1160,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "dokter",
+    "match_type": "prefix",
+    "priority": 1170,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "laboratorium",
+    "match_type": "prefix",
+    "priority": 1180,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "prodia",
+    "match_type": "prefix",
+    "priority": 1190,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "halodoc",
+    "match_type": "prefix",
+    "priority": 1200,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "optik",
+    "match_type": "prefix",
+    "priority": 1210,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "poli umum",
+    "match_type": "prefix",
+    "priority": 1220,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "medis",
+    "match_type": "prefix",
+    "priority": 1230,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "KF",
+    "match_type": "word",
+    "priority": 1240,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "health",
+    "keyword": "K24",
+    "match_type": "word",
+    "priority": 1250,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "spbu",
+    "match_type": "prefix",
+    "priority": 1260,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "pertamina",
+    "match_type": "prefix",
+    "priority": 1270,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "mypertamina",
+    "match_type": "prefix",
+    "priority": 1280,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "bandar udara",
+    "match_type": "prefix",
+    "priority": 1290,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "shell",
+    "match_type": "prefix",
+    "priority": 1300,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "parkir",
+    "match_type": "prefix",
+    "priority": 1310,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "parking",
+    "match_type": "prefix",
+    "priority": 1320,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "bensin",
+    "match_type": "prefix",
+    "priority": 1330,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "kereta commuter",
+    "match_type": "prefix",
+    "priority": 1340,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "commuter",
+    "match_type": "prefix",
+    "priority": 1350,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "stasiun",
+    "match_type": "prefix",
+    "priority": 1360,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "transjakarta",
+    "match_type": "prefix",
+    "priority": 1370,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "goride",
+    "match_type": "prefix",
+    "priority": 1380,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "go-ride",
+    "match_type": "prefix",
+    "priority": 1390,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "go-bird",
+    "match_type": "prefix",
+    "priority": 1400,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "gosend",
+    "match_type": "prefix",
+    "priority": 1410,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "gocar",
+    "match_type": "prefix",
+    "priority": 1420,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "go-car",
+    "match_type": "prefix",
+    "priority": 1430,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "grab",
+    "match_type": "prefix",
+    "priority": 1440,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "planet ban",
+    "match_type": "prefix",
+    "priority": 1450,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "cuci motor",
+    "match_type": "prefix",
+    "priority": 1460,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "servis",
+    "match_type": "prefix",
+    "priority": 1470,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "bengkel",
+    "match_type": "prefix",
+    "priority": 1480,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "transport",
+    "match_type": "prefix",
+    "priority": 1490,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "e-money",
+    "match_type": "prefix",
+    "priority": 1500,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "emoney",
+    "match_type": "prefix",
+    "priority": 1510,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "flazz",
+    "match_type": "prefix",
+    "priority": 1520,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "damri",
+    "match_type": "prefix",
+    "priority": 1530,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "ojek",
+    "match_type": "prefix",
+    "priority": 1540,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "xanhsm",
+    "match_type": "prefix",
+    "priority": 1550,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "bluebird",
+    "match_type": "prefix",
+    "priority": 1560,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "maxim",
+    "match_type": "prefix",
+    "priority": 1570,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "jaklingko",
+    "match_type": "prefix",
+    "priority": 1580,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "LRT",
+    "match_type": "word",
+    "priority": 1590,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "MRT",
+    "match_type": "word",
+    "priority": 1600,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "KRL",
+    "match_type": "word",
+    "priority": 1610,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "tol",
+    "match_type": "word",
+    "priority": 1620,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "transport",
+    "keyword": "helm",
+    "match_type": "word",
+    "priority": 1630,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "gofood",
+    "match_type": "prefix",
+    "priority": 1640,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "go-food",
+    "match_type": "prefix",
+    "priority": 1650,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "grabfood",
+    "match_type": "prefix",
+    "priority": 1660,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "shopeefood",
+    "match_type": "prefix",
+    "priority": 1670,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "warung",
+    "match_type": "prefix",
+    "priority": 1680,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "waroeng",
+    "match_type": "prefix",
+    "priority": 1690,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "warteg",
+    "match_type": "prefix",
+    "priority": 1700,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "warkop",
+    "match_type": "prefix",
+    "priority": 1710,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "resto",
+    "match_type": "prefix",
+    "priority": 1720,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "soto",
+    "match_type": "prefix",
+    "priority": 1730,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "sate",
+    "match_type": "prefix",
+    "priority": 1740,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "bakso",
+    "match_type": "prefix",
+    "priority": 1750,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "baso",
+    "match_type": "prefix",
+    "priority": 1760,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "bakmi",
+    "match_type": "prefix",
+    "priority": 1770,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "nasi",
+    "match_type": "prefix",
+    "priority": 1780,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "ayam",
+    "match_type": "prefix",
+    "priority": 1790,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "bebek",
+    "match_type": "prefix",
+    "priority": 1800,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "pecel",
+    "match_type": "prefix",
+    "priority": 1810,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kopi",
+    "match_type": "prefix",
+    "priority": 1820,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "coffee",
+    "match_type": "prefix",
+    "priority": 1830,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "cafe",
+    "match_type": "prefix",
+    "priority": 1840,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kedai",
+    "match_type": "prefix",
+    "priority": 1850,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "solaria",
+    "match_type": "prefix",
+    "priority": 1860,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "martabak",
+    "match_type": "prefix",
+    "priority": 1870,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "sabana",
+    "match_type": "prefix",
+    "priority": 1880,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "ramen",
+    "match_type": "prefix",
+    "priority": 1890,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "curry",
+    "match_type": "prefix",
+    "priority": 1900,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "steak",
+    "match_type": "prefix",
+    "priority": 1910,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kelapa",
+    "match_type": "prefix",
+    "priority": 1920,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "pempek",
+    "match_type": "prefix",
+    "priority": 1930,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "siomay",
+    "match_type": "prefix",
+    "priority": 1940,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "somay",
+    "match_type": "prefix",
+    "priority": 1950,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "batagor",
+    "match_type": "prefix",
+    "priority": 1960,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "dimsum",
+    "match_type": "prefix",
+    "priority": 1970,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "roti",
+    "match_type": "prefix",
+    "priority": 1980,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "bakery",
+    "match_type": "prefix",
+    "priority": 1990,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kue",
+    "match_type": "prefix",
+    "priority": 2000,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "durian",
+    "match_type": "prefix",
+    "priority": 2010,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "cimol",
+    "match_type": "prefix",
+    "priority": 2020,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "seblak",
+    "match_type": "prefix",
+    "priority": 2030,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kebab",
+    "match_type": "prefix",
+    "priority": 2040,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "burger",
+    "match_type": "prefix",
+    "priority": 2050,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "pizza",
+    "match_type": "prefix",
+    "priority": 2060,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "ketoprak",
+    "match_type": "prefix",
+    "priority": 2070,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "bubur",
+    "match_type": "prefix",
+    "priority": 2080,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "gorengan",
+    "match_type": "prefix",
+    "priority": 2090,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "tahu",
+    "match_type": "word",
+    "priority": 2100,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "tempe",
+    "match_type": "prefix",
+    "priority": 2110,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "jajan",
+    "match_type": "prefix",
+    "priority": 2120,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "makan",
+    "match_type": "prefix",
+    "priority": 2130,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "minum",
+    "match_type": "prefix",
+    "priority": 2140,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "mixue",
+    "match_type": "prefix",
+    "priority": 2150,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "chatime",
+    "match_type": "prefix",
+    "priority": 2160,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "starbucks",
+    "match_type": "prefix",
+    "priority": 2170,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "snack",
+    "match_type": "prefix",
+    "priority": 2180,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "cendol",
+    "match_type": "prefix",
+    "priority": 2190,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kantin",
+    "match_type": "prefix",
+    "priority": 2200,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "mcd",
+    "match_type": "prefix",
+    "priority": 2210,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "hokben",
+    "match_type": "prefix",
+    "priority": 2220,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "asinan",
+    "match_type": "prefix",
+    "priority": 2230,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "lumpia",
+    "match_type": "prefix",
+    "priority": 2240,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "keripik",
+    "match_type": "prefix",
+    "priority": 2250,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "donat",
+    "match_type": "prefix",
+    "priority": 2260,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "dunkin",
+    "match_type": "prefix",
+    "priority": 2270,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "buah",
+    "match_type": "prefix",
+    "priority": 2280,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "jambu",
+    "match_type": "prefix",
+    "priority": 2290,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "pisang",
+    "match_type": "prefix",
+    "priority": 2300,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "melon",
+    "match_type": "prefix",
+    "priority": 2310,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "semangka",
+    "match_type": "prefix",
+    "priority": 2320,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "peyek",
+    "match_type": "prefix",
+    "priority": 2330,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "vendmart",
+    "match_type": "prefix",
+    "priority": 2340,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "liwet",
+    "match_type": "prefix",
+    "priority": 2350,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "pukis",
+    "match_type": "prefix",
+    "priority": 2360,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "combro",
+    "match_type": "prefix",
+    "priority": 2370,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "cincau",
+    "match_type": "prefix",
+    "priority": 2380,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "shawarma",
+    "match_type": "prefix",
+    "priority": 2390,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "sop",
+    "match_type": "prefix",
+    "priority": 2400,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "ubi bakar",
+    "match_type": "prefix",
+    "priority": 2410,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "es krim",
+    "match_type": "prefix",
+    "priority": 2420,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "es kelapa",
+    "match_type": "prefix",
+    "priority": 2430,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "jus",
+    "match_type": "prefix",
+    "priority": 2440,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "domino",
+    "match_type": "prefix",
+    "priority": 2450,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "katering",
+    "match_type": "prefix",
+    "priority": 2460,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "catering",
+    "match_type": "prefix",
+    "priority": 2470,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "rujak",
+    "match_type": "prefix",
+    "priority": 2480,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "kfc",
+    "match_type": "prefix",
+    "priority": 2490,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "cfc",
+    "match_type": "prefix",
+    "priority": 2500,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "katupek",
+    "match_type": "prefix",
+    "priority": 2510,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "rendang",
+    "match_type": "prefix",
+    "priority": 2520,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "padang",
+    "match_type": "prefix",
+    "priority": 2530,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "hokkaido",
+    "match_type": "prefix",
+    "priority": 2540,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "gultik",
+    "match_type": "prefix",
+    "priority": 2550,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "sempol",
+    "match_type": "prefix",
+    "priority": 2560,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "sambal",
+    "match_type": "prefix",
+    "priority": 2570,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "dcrepes",
+    "match_type": "prefix",
+    "priority": 2580,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "crepes",
+    "match_type": "prefix",
+    "priority": 2590,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "RM",
+    "match_type": "word",
+    "priority": 2600,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "mie",
+    "match_type": "word",
+    "priority": 2610,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "es",
+    "match_type": "word",
+    "priority": 2620,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "juice",
+    "match_type": "word",
+    "priority": 2630,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "teh",
+    "match_type": "word",
+    "priority": 2640,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "tea",
+    "match_type": "word",
+    "priority": 2650,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "dining",
+    "keyword": "A&W",
+    "match_type": "word",
+    "priority": 2660,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "alfa",
+    "match_type": "prefix",
+    "priority": 2670,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "indomaret",
+    "match_type": "prefix",
+    "priority": 2680,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "indomart",
+    "match_type": "prefix",
+    "priority": 2690,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "tip top",
+    "match_type": "prefix",
+    "priority": 2700,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "yogya",
+    "match_type": "prefix",
+    "priority": 2710,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "superindo",
+    "match_type": "prefix",
+    "priority": 2720,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "super indo",
+    "match_type": "prefix",
+    "priority": 2730,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "hypermart",
+    "match_type": "prefix",
+    "priority": 2740,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "transmart",
+    "match_type": "prefix",
+    "priority": 2750,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "lottemart",
+    "match_type": "prefix",
+    "priority": 2760,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "carrefour",
+    "match_type": "prefix",
+    "priority": 2770,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "lawson",
+    "match_type": "prefix",
+    "priority": 2780,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "family mart",
+    "match_type": "prefix",
+    "priority": 2790,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "familymart",
+    "match_type": "prefix",
+    "priority": 2800,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "toko kelontong",
+    "match_type": "prefix",
+    "priority": 2810,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "kelontong",
+    "match_type": "prefix",
+    "priority": 2820,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "sayur",
+    "match_type": "prefix",
+    "priority": 2830,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "beras",
+    "match_type": "prefix",
+    "priority": 2840,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "sabun",
+    "match_type": "prefix",
+    "priority": 2850,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "tisu",
+    "match_type": "prefix",
+    "priority": 2860,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "laundry",
+    "match_type": "prefix",
+    "priority": 2870,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "pasar",
+    "match_type": "prefix",
+    "priority": 2880,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "sembako",
+    "match_type": "prefix",
+    "priority": 2890,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "minimarket",
+    "match_type": "prefix",
+    "priority": 2900,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "supermarket",
+    "match_type": "prefix",
+    "priority": 2910,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "mr diy",
+    "match_type": "prefix",
+    "priority": 2920,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "azko",
+    "match_type": "prefix",
+    "priority": 2930,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "ace hardware",
+    "match_type": "prefix",
+    "priority": 2940,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "supply",
+    "match_type": "prefix",
+    "priority": 2950,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "sprei",
+    "match_type": "prefix",
+    "priority": 2960,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "groceries",
+    "keyword": "belanja",
+    "match_type": "prefix",
+    "priority": 2970,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "barber",
+    "match_type": "prefix",
+    "priority": 2980,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "salon",
+    "match_type": "prefix",
+    "priority": 2990,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "miniso",
+    "match_type": "prefix",
+    "priority": 3000,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "skincare",
+    "match_type": "prefix",
+    "priority": 3010,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "kerudung",
+    "match_type": "prefix",
+    "priority": 3020,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "mukena",
+    "match_type": "prefix",
+    "priority": 3030,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "baju",
+    "match_type": "prefix",
+    "priority": 3040,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "celana",
+    "match_type": "prefix",
+    "priority": 3050,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "sepatu",
+    "match_type": "prefix",
+    "priority": 3060,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "sandal",
+    "match_type": "prefix",
+    "priority": 3070,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "bedak",
+    "match_type": "prefix",
+    "priority": 3080,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "kaoskaki",
+    "match_type": "prefix",
+    "priority": 3090,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "kaos",
+    "match_type": "prefix",
+    "priority": 3100,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "uniqlo",
+    "match_type": "prefix",
+    "priority": 3110,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "adidas",
+    "match_type": "prefix",
+    "priority": 3120,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "pijat",
+    "match_type": "prefix",
+    "priority": 3130,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "pijet",
+    "match_type": "prefix",
+    "priority": 3140,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "sports",
+    "match_type": "prefix",
+    "priority": 3150,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "bata",
+    "match_type": "word",
+    "priority": 3160,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "personal_care",
+    "keyword": "H&M",
+    "match_type": "word",
+    "priority": 3170,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "cinema",
+    "match_type": "prefix",
+    "priority": 3180,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "studio foto",
+    "match_type": "prefix",
+    "priority": 3190,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "xxi",
+    "match_type": "prefix",
+    "priority": 3200,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "cgv",
+    "match_type": "prefix",
+    "priority": 3210,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "tmii",
+    "match_type": "prefix",
+    "priority": 3220,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "taman mini",
+    "match_type": "prefix",
+    "priority": 3230,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "fantasy",
+    "match_type": "prefix",
+    "priority": 3240,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "amazone",
+    "match_type": "prefix",
+    "priority": 3250,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "playground",
+    "match_type": "prefix",
+    "priority": 3260,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "gramedia",
+    "match_type": "prefix",
+    "priority": 3270,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "kinokuniya",
+    "match_type": "prefix",
+    "priority": 3280,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "kids station",
+    "match_type": "prefix",
+    "priority": 3290,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "hobby",
+    "match_type": "prefix",
+    "priority": 3300,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "playbox",
+    "match_type": "prefix",
+    "priority": 3310,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "timezone",
+    "match_type": "prefix",
+    "priority": 3320,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "coda",
+    "match_type": "prefix",
+    "priority": 3330,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "payermax",
+    "match_type": "prefix",
+    "priority": 3340,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "netshort",
+    "match_type": "prefix",
+    "priority": 3350,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "entertainment",
+    "keyword": "skyworld",
+    "match_type": "prefix",
+    "priority": 3360,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "traveloka",
+    "match_type": "prefix",
+    "priority": 3370,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "tiket.com",
+    "match_type": "prefix",
+    "priority": 3380,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "agoda",
+    "match_type": "prefix",
+    "priority": 3390,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "booking.com",
+    "match_type": "prefix",
+    "priority": 3400,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "hotel",
+    "match_type": "prefix",
+    "priority": 3410,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "mercure",
+    "match_type": "prefix",
+    "priority": 3420,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "sea world",
+    "match_type": "prefix",
+    "priority": 3430,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "garuda",
+    "match_type": "prefix",
+    "priority": 3440,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "citilink",
+    "match_type": "prefix",
+    "priority": 3450,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "lion air",
+    "match_type": "prefix",
+    "priority": 3460,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "kereta api",
+    "match_type": "prefix",
+    "priority": 3470,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "kai access",
+    "match_type": "prefix",
+    "priority": 3480,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "travel",
+    "keyword": "pesawat",
+    "match_type": "prefix",
+    "priority": 3490,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_services",
+    "keyword": "iuran",
+    "match_type": "prefix",
+    "priority": 3500,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_services",
+    "keyword": "potong rumput",
+    "match_type": "prefix",
+    "priority": 3510,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_services",
+    "keyword": "arisan",
+    "match_type": "prefix",
+    "priority": 3520,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_services",
+    "keyword": "kebersihan",
+    "match_type": "prefix",
+    "priority": 3530,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_services",
+    "keyword": "satpam",
+    "match_type": "prefix",
+    "priority": 3540,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_equipment",
+    "keyword": "ikea",
+    "match_type": "prefix",
+    "priority": 3550,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_equipment",
+    "keyword": "informa",
+    "match_type": "prefix",
+    "priority": 3560,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_equipment",
+    "keyword": "electronic",
+    "match_type": "prefix",
+    "priority": 3570,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "home_equipment",
+    "keyword": "elektronik",
+    "match_type": "prefix",
+    "priority": 3580,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "sedekah",
+    "match_type": "prefix",
+    "priority": 3590,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "donasi",
+    "match_type": "prefix",
+    "priority": 3600,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "infaq",
+    "match_type": "prefix",
+    "priority": 3610,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "masjid",
+    "match_type": "prefix",
+    "priority": 3620,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "zakat",
+    "match_type": "prefix",
+    "priority": 3630,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "baznas",
+    "match_type": "prefix",
+    "priority": 3640,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "qurban",
+    "match_type": "prefix",
+    "priority": 3650,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "yayasan",
+    "match_type": "prefix",
+    "priority": 3660,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "dompet dhuafa",
+    "match_type": "prefix",
+    "priority": 3670,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "kitabisa",
+    "match_type": "prefix",
+    "priority": 3680,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "donation",
+    "keyword": "angpao",
+    "match_type": "prefix",
+    "priority": 3690,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "housing",
+    "keyword": "sewa rumah",
+    "match_type": "prefix",
+    "priority": 3691,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "housing",
+    "keyword": "kontrakan",
+    "match_type": "prefix",
+    "priority": 3692,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "housing",
+    "keyword": "cicilan rumah",
+    "match_type": "prefix",
+    "priority": 3693,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "housing",
+    "keyword": "angsuran rumah",
+    "match_type": "prefix",
+    "priority": 3694,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "housing",
+    "keyword": "kpr",
+    "match_type": "word",
+    "priority": 3695,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "insurance",
+    "keyword": "asuransi",
+    "match_type": "prefix",
+    "priority": 3700,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "insurance",
+    "keyword": "bpjs",
+    "match_type": "prefix",
+    "priority": 3710,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "tax",
+    "keyword": "pajak kendaraan",
+    "match_type": "prefix",
+    "priority": 3720,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "tax",
+    "keyword": "samsat",
+    "match_type": "prefix",
+    "priority": 3730,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "tax",
+    "keyword": "PBB",
+    "match_type": "prefix",
+    "priority": 3740,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "tax",
+    "keyword": "DJP",
+    "match_type": "prefix",
+    "priority": 3750,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "work",
+    "keyword": "upwork",
+    "match_type": "prefix",
+    "priority": 3760,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "unspecified",
+    "line_type": "Top Up Wallet",
+    "match_type": "prefix",
+    "is_review_required": true,
+    "priority": 3770,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "unspecified",
+    "line_type": "Isi Saldo E-Wallet",
+    "match_type": "prefix",
+    "is_review_required": true,
+    "priority": 3780,
+    "origin": "default"
+  },
+  {
+    "ledger_account": "unspecified",
+    "line_type": "Isi Saldo Dompet Digital",
+    "match_type": "prefix",
+    "is_review_required": true,
+    "priority": 3790,
+    "origin": "default"
+  }
+]

@@ -1,0 +1,20 @@
+[package]
+name = "bridge"
+description = "Turns screen commands into use cases, and results into JSON for the screen."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+model = { path = "../../crates/model" }
+logic = { path = "../../crates/logic" }
+infrastructure = { path = "../../crates/infrastructure" }
+serde_json = "1.0.157"
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "pb3-bridge"
+path = "src/main.rs"
